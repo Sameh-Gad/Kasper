@@ -6,6 +6,22 @@ A responsive one-page agency website built with semantic HTML5 and pure CSS3, wi
 
 ![Kasper preview](img/Screenshot.png)
 
+## Project Background
+
+This is a course-based learning project built by following HTML and CSS lessons from Elzero Web School.
+
+The project follows the course material and was completed as part of my practical learning journey. It helped me practice HTML structure, CSS styling, responsive layouts, and frontend fundamentals.
+
+This repository is presented as a learning exercise, not as an original design project.
+
+### What I practiced
+
+- Semantic HTML5 page structure
+- Flexbox and CSS Grid layouts
+- Responsive design with media queries
+- CSS custom properties for the colour palette
+- CSS transitions and keyframe animations
+
 ## Sections
 
 Home, Services, Design showcase, Portfolio, Video, About, Statistics, Skills, Pricing, Newsletter and Contact.
@@ -45,7 +61,3 @@ Kasper/
 ├── img/                # WebP imagery, logo and preview screenshot
 └── webfonts/           # Font Awesome font files
 ```
-
-## Credits
-
-Built as part of my frontend learning journey, following the Kasper design exercise from [Elzero Web School](https://elzero.org/). The markup and styling are my own implementation.

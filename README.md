@@ -46,10 +46,6 @@ Kasper/
 └── webfonts/           # Font Awesome font files
 ```
 
-## Notes
-
-- `css/kaspar.css` is the only stylesheet the page loads. `base.css`, `components.css`, `layout.css` and `utilities.css` are earlier split-up drafts and are not referenced by `index.html`.
-
 ## Credits
 
 Built as part of my frontend learning journey, following the Kasper design exercise from [Elzero Web School](https://elzero.org/). The markup and styling are my own implementation.

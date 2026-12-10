@@ -61,10 +61,10 @@
     <button class="change-background fa-angle-right" aria-label="Next slide">
         <i class="fas fa-angle-right" aria-hidden="true"></i>
     </button>
-    <ul class="bullets" role="tablist" aria-label="Slide indicators">
-        <li role="tab" aria-selected="false" aria-label="Slide 1"></li>
-        <li role="tab" aria-selected="true" aria-label="Slide 2" class="active"></li>
-        <li role="tab" aria-selected="false" aria-label="Slide 3"></li>
+    <ul class="bullets" aria-hidden="true">
+        <li></li>
+        <li class="active"></li>
+        <li></li>
     </ul>
    </section>
    <!-- Services Section -->
@@ -126,68 +126,68 @@
         <h2 id="portfolio-heading">Portfolio</h2>
         <p>Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem. Mauris blandit aliquet elit, eget tincidunt.</p>
       </div>
-      <ul class="shuffle" role="tablist" aria-label="Portfolio categories">
-        <li role="tab" aria-selected="true" class="active">All</li>
-        <li role="tab" aria-selected="false">App</li>
-        <li role="tab" aria-selected="false">Photo</li>
-        <li role="tab" aria-selected="false">Web</li>
-        <li role="tab" aria-selected="false">Print</li>
+      <ul class="shuffle" aria-label="Portfolio categories">
+        <li class="active">All</li>
+        <li>App</li>
+        <li>Photo</li>
+        <li>Web</li>
+        <li>Print</li>
       </ul>
       <div class="imgs-container" role="region">
         <!-- Portfolio Images -->
         <figure class="box">
            <img src="img/shuffle-01.webp" alt="Design project" loading="lazy" >
            <figcaption class="caption">
-            <h4>Awesome Image</h4>
+            <h3>Awesome Image</h3>
             <p>Photography</p>
            </figcaption>
         </figure>
         <figure class="box">
            <img src="img/shuffle-02.webp" alt="Design project" loading="lazy">
            <figcaption class="caption">
-            <h4>Awesome Image</h4>
+            <h3>Awesome Image</h3>
             <p>Photography</p>
            </figcaption>
         </figure>
         <figure class="box">
            <img src="img/shuffle-03.webp" alt="Design project" loading="lazy">
            <figcaption class="caption">
-            <h4>Awesome Image</h4>
+            <h3>Awesome Image</h3>
             <p>Photography</p>
            </figcaption>
         </figure>
         <figure class="box">
            <img src="img/shuffle-04.webp" alt="Design project" loading="lazy">
            <figcaption class="caption">
-            <h4>Awesome Image</h4>
+            <h3>Awesome Image</h3>
             <p>Photography</p>
            </figcaption>
         </figure>
         <figure class="box">
            <img src="img/shuffle-05.webp" alt="Design project" loading="lazy">
            <figcaption class="caption">
-            <h4>Awesome Image</h4>
+            <h3>Awesome Image</h3>
             <p>Photography</p>
            </figcaption>
         </figure>
         <figure class="box">
            <img src="img/shuffle-06.webp" alt="Design project" loading="lazy">
            <figcaption class="caption">
-            <h4>Awesome Image</h4>
+            <h3>Awesome Image</h3>
             <p>Photography</p>
            </figcaption>
         </figure>
         <figure class="box">
            <img src="img/shuffle-07.webp" alt="Design project" loading="lazy">
            <figcaption class="caption">
-            <h4>Awesome Image</h4>
+            <h3>Awesome Image</h3>
             <p>Photography</p>
            </figcaption>
         </figure>
         <figure class="box">
            <img src="img/shuffle-08.webp" alt="Design project" loading="lazy">
            <figcaption class="caption">
-            <h4>Awesome Image</h4>
+            <h3>Awesome Image</h3>
             <p>Photography</p>
            </figcaption>
         </figure>
@@ -200,7 +200,7 @@
       Cannot play this video
     </video>
     <div class="text">
-        <h2>Super Awesome Video Here</h2>
+        <h2 id="video-heading">Super Awesome Video Here</h2>
         <p>It's All You Need</p>
         <button>See More</button>
     </div>
@@ -267,26 +267,26 @@
             <h3>Skills</h3>
             <p>We have extensive experience in various technologies</p>
             <div class="prog-holder">
-                <h4>Adobe</h4>
-                <div class="prog" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                <h4 id="skill-adobe">Adobe</h4>
+                <div class="prog" role="progressbar" aria-labelledby="skill-adobe" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
                     <span style="width: 90%" data-progress="90%"></span>
                 </div>
             </div>
             <div class="prog-holder">
-                <h4>HTML & CSS</h4>
-                <div class="prog" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                <h4 id="skill-html-css">HTML & CSS</h4>
+                <div class="prog" role="progressbar" aria-labelledby="skill-html-css" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
                     <span style="width: 85%" data-progress="85%"></span>
                 </div>
             </div>
             <div class="prog-holder">
-                <h4>JavaScript</h4>
-                <div class="prog" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                <h4 id="skill-javascript">JavaScript</h4>
+                <div class="prog" role="progressbar" aria-labelledby="skill-javascript" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
                     <span style="width: 80%" data-progress="80%"></span>
                 </div>
             </div>
             <div class="prog-holder">
-                <h4>PHP</h4>
-                <div class="prog" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                <h4 id="skill-php">PHP</h4>
+                <div class="prog" role="progressbar" aria-labelledby="skill-php" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
                     <span style="width: 90%" data-progress="90%"></span>
                 </div>
             </div>
@@ -296,6 +296,7 @@
    <!-- Quote Section -->
    <section class="quote" aria-labelledby="quote-heading">
       <div class="container">
+        <h2 id="quote-heading" class="sr-only">Client testimonial</h2>
         <blockquote>
           <q>Accumsan id imperdiet et, porttitor at sem. Mauris blandit aliquet elit, eget tincidunt.</q>
           <footer> <cite>John Doe</cite></footer>
@@ -387,7 +388,7 @@
       <p>Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem. Mauris blandit aliquet elit, eget tincidunt.</p>
     </div>
     <div class="content">
-      <form action="#" method="post" role="form">
+      <form action="#" method="post">
         <label for="contact-name" class="sr-only">Your Name</label>
         <input class="main-input" type="text" id="contact-name" name="name" placeholder="Your Name" required />
         <label for="contact-email" class="sr-only">Your Email</label>
@@ -403,7 +404,7 @@
             <a href="tel:+00123456789" class="phone">+00 123.456.789</a><br />
             <a href="mailto:info@example.com" class="email">info@example.com</a>
           </p>
-          <h4>Where We Are</h4>
+          <h3>Where We Are</h3>
           <p>Awesome Address 17<br />New York, NYC<br />123-4567-890<br />USA</p>
         </address>
       </div>
@@ -440,7 +441,9 @@
   const toggle = document.querySelector(".toggle-menu");
   const menu = document.getElementById("main-menu");
   toggle.addEventListener("click", () => {
-    menu.classList.toggle("Active");
+    const open = menu.classList.toggle("Active");
+    toggle.setAttribute("aria-expanded", String(open));
+    toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
   });
 
   const btn = document.querySelector('.back-to-top');
@@ -451,10 +454,16 @@
       btn.classList.remove('show');
     }
   });
-  document.querySelectorAll('img[loading="lazy"]').forEach(img => {
-    img.addEventListener('load', () => {
-      img.classList.add('loaded');
-    });
+  document.querySelectorAll('img[loading="lazy"]').forEach((img) => {
+    const reveal = () => img.classList.add('loaded');
+    // A cached image can finish before this script runs, and then the load
+    // event never fires again: reveal it now instead of leaving it at opacity 0.
+    if (img.complete) {
+      reveal();
+      return;
+    }
+    img.addEventListener('load', reveal);
+    img.addEventListener('error', reveal);
   });
 </script>
 </body>

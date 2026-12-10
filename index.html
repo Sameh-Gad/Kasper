@@ -455,13 +455,19 @@
     }
   });
   document.querySelectorAll('img[loading="lazy"]').forEach((img) => {
-    const reveal = () => img.classList.add('loaded');
+    const reveal = () => {
+      img.classList.remove('fade-pending');
+      img.classList.add('loaded');
+    };
     // A cached image can finish before this script runs, and then the load
-    // event never fires again: reveal it now instead of leaving it at opacity 0.
+    // event never fires again: reveal it now instead of leaving it hidden.
     if (img.complete) {
       reveal();
       return;
     }
+    // Hidden only once this script is running, so the images still show if
+    // JavaScript never runs.
+    img.classList.add('fade-pending');
     img.addEventListener('load', reveal);
     img.addEventListener('error', reveal);
   });

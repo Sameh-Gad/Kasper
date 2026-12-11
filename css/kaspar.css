@@ -7,7 +7,7 @@
    --main-color: #19c8fa;
   --transparent-color: rgb(15 116 143 / 70%);
   --dark-color: #333;
-  --text-color: #777;
+  --text-color: #6b6b6b;
   --white-color: #fff;
   --black-color: #000;
   
@@ -76,7 +76,7 @@ body {
   position: absolute;      
   top: -40px;               
   left: 0;                 
-  background: var(--main-color); 
+  background: var(--dark-color); 
   color: var(--white-color);     
   padding: 8px 16px;       
   text-decoration: none;   
@@ -125,8 +125,11 @@ img {
 }
 
 img[loading="lazy"] {
-  opacity: 0;
   transition: opacity 0.5s;
+}
+
+img[loading="lazy"].fade-pending {
+  opacity: 0;
 }
 
 img.loaded {
@@ -715,7 +718,8 @@ gap: 10px;
 
 .portfolio .box:hover .caption { bottom: 0;}
 
-.portfolio .box .caption h4 {
+.portfolio .box .caption h3 {
+  font-size: 1em;
   font-weight: 600;
   margin-bottom: 10px;
   color: var(--dark-color);
@@ -1427,7 +1431,7 @@ gap: 10px;
   text-decoration: underline;
 }
 
-.contact .info h4 {
+.contact .info h3 {
   margin-top: 60px;
   text-transform: uppercase;
   font-weight: 600;

@@ -1613,3 +1613,39 @@ gap: 10px;
     padding-inline: max(15px, env(safe-area-inset-left)) max(15px, env(safe-area-inset-right));
   }
 }
+/* ===================================
+   Code Cards
+   The "Inside The Code" section reuses
+   the plan card layout, so the price
+   prefix and "/Mo" suffix do not apply.
+   =================================== */
+.plan .head span::before,
+.plan .head span::after {
+  content: none;
+}
+
+/* Contact links keep their own casing inside the uppercase info block */
+.contact .info .email {
+  display: block;
+  color: var(--main-color);
+  font-size: 1.125rem;
+  text-transform: none;
+  font-weight: 600;
+  transition: color var(--transition-speed);
+}
+
+.contact .info .email:hover {
+  color: #15a8d8;
+  text-decoration: underline;
+}
+
+/* Cards in the code section keep their links on the same line */
+.plans .plan {
+  display: flex;
+  flex-direction: column;
+}
+
+.plan .foot {
+  margin-top: auto;
+  padding: 0 20px 30px;
+}

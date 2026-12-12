@@ -108,7 +108,7 @@ ul, ol {
 a {
   color: inherit;
   text-decoration: none;
-  transition: all var(--transition-speed);
+  transition: color var(--transition-speed);
 }
 
 a:hover {
@@ -140,7 +140,6 @@ button {
   font-family: inherit;
   border: none;
   background: none;
-  transition: all var(--transition-speed);
 }
 
 .container {
@@ -233,7 +232,6 @@ header nav {
   display: none;
   background: transparent;
   border-radius: 4px;
-  transition: all var(--transition-speed);
 }
 
 @media (max-width: 767px) {
@@ -252,7 +250,7 @@ header nav ul {display: flex;}
     opacity: 0;
     visibility: hidden;
     transform: translateY(-10px);
-    transition: all var(--transition-speed);
+    transition: opacity var(--transition-speed), transform var(--transition-speed), max-height var(--transition-speed);
     max-height: 0;
     overflow: hidden;
   }
@@ -445,7 +443,7 @@ header nav ul li a:hover::after {
   background-color: var(--white-color);
   border-radius: 8px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-  transition: all var(--transition-speed);
+  transition: transform var(--transition-speed), box-shadow var(--transition-speed);
 }
 
 .srv-box:hover {
@@ -624,7 +622,8 @@ header nav ul li a:hover::after {
 
 .portfolio .box:hover .caption { bottom: 0;}
 
-.portfolio .box .caption h4 {
+.portfolio .box .caption h3 {
+  font-size: 1em;
   font-weight: 600;
   margin-bottom: 10px;
   color: var(--dark-color);
@@ -689,7 +688,7 @@ header nav ul li a:hover::after {
   padding: 20px;
   color: var(--white-color);
   background-color: var(--transparent-color);
-  transition: all var(--transition-speed);
+  transition: transform var(--transition-speed), background-color var(--transition-speed);
   border-radius: 8px;
 }
 .stats .box:hover {
@@ -707,7 +706,7 @@ header nav ul li a:hover::after {
   border-radius: 50%;
   margin: 0 auto 30px;
   font-size: 1.5rem;
-  transition: all var(--transition-speed);
+  transition: background-color var(--transition-speed), transform var(--transition-speed);
 }
 
 .stats .box:hover i {
@@ -772,7 +771,7 @@ header nav ul li a:hover::after {
   padding: 20px;
   background-color: #f9f9f9;
   border-radius: 8px;
-  transition: all var(--transition-speed);
+  transition: box-shadow var(--transition-speed), transform var(--transition-speed);
 }
 
 .reviews .content:hover {
@@ -937,7 +936,7 @@ header nav ul li a:hover::after {
  text-align: center;
  border-radius: 3px;
  overflow: hidden;
- transition: all var(--transition-speed);
+ transition: transform var(--transition-speed), box-shadow var(--transition-speed);
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
 }
 
@@ -994,7 +993,7 @@ header nav ul li a:hover::after {
   color: var(--main-color);
   font-weight: 600;
   border-radius: 30px;
-  transition: all var(--transition-speed);
+  transition: background-color var(--transition-speed), color var(--transition-speed), transform var(--transition-speed);
 }
 
 .build-card:hover .foot a {
@@ -1021,7 +1020,7 @@ header nav ul li a:hover::after {
   padding: 15px 10px;
   border-radius: 20px;
   font-weight: 600;
-  transition: all var(--transition-speed);
+  transition: background-color var(--transition-speed), transform var(--transition-speed), box-shadow var(--transition-speed);
   box-shadow: 0 4px 10px rgba(25, 200, 250, 0.3);
 }
 
@@ -1092,7 +1091,6 @@ header nav ul li a:hover::after {
 }
 
 .subscribe form input[type="email"]:focus {
-  outline: none;
   background: rgba(255, 255, 255, 0.3);
 }
 
@@ -1104,7 +1102,7 @@ header nav ul li a:hover::after {
   text-transform: uppercase;
   font-weight: 600;
   cursor: pointer;
-  transition: all var(--transition-speed);
+  transition: background-color var(--transition-speed);
 }
 
 .subscribe form input[type="submit"]:hover {
@@ -1159,7 +1157,7 @@ header nav ul li a:hover::after {
   border: 1px solid #ddd;
   border-radius: 8px;
   font-size: 1rem;
-  transition: all var(--transition-speed);
+  transition: border-color var(--transition-speed), box-shadow var(--transition-speed);
 }
 
 .contact .main-input:focus {
@@ -1187,7 +1185,7 @@ header nav ul li a:hover::after {
   font-weight: 600;
   cursor: pointer;
   align-self: flex-end;
-  transition: all var(--transition-speed);
+  transition: background-color var(--transition-speed), transform var(--transition-speed), box-shadow var(--transition-speed);
   box-shadow: 0 4px 10px rgba(25, 200, 250, 0.3);
 }
 
@@ -1211,7 +1209,7 @@ header nav ul li a:hover::after {
   color: var(--dark-color);
 }
 
-.contact .info h4 {
+.contact .info h3 {
   margin-top: 60px;
   text-transform: uppercase;
   font-weight: 600;
@@ -1261,7 +1259,7 @@ header nav ul li a:hover::after {
   border-radius: 50%;
   color: var(--white-color);
   font-size: 1.25rem;
-  transition: all var(--transition-speed);
+  transition: background-color var(--transition-speed), transform var(--transition-speed), box-shadow var(--transition-speed);
 }
 
 .social-icons a:hover {
@@ -1299,7 +1297,7 @@ header nav ul li a:hover::after {
   opacity: 0;
   visibility: hidden;
   transform: translateY(20px);
-  transition: all var(--transition-speed);
+  transition: opacity var(--transition-speed), transform var(--transition-speed), background-color var(--transition-speed), box-shadow var(--transition-speed);
   z-index: 999;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
 }
@@ -1335,16 +1333,6 @@ header nav ul li a:hover::after {
     transition: none !important;
     scroll-behavior: auto !important;
   }
-}
-/* ===================================
-      Performance Optimizations
-   =================================== */
-.srv-box,
-.portfolio .box,
-.build-card,
-.stats .box,
-.back-to-top {
-  will-change: transform;
 }
 /* ===================================
            Custom Scrollbar

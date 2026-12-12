@@ -24,8 +24,6 @@
           Global Reset
    =================================== */
 * {
-  -webkit-box-sizing: border-box;
-  -moz-box-sizing: border-box;
   box-sizing: border-box;
   padding: 0;
   margin: 0;
@@ -235,12 +233,12 @@ header nav {
 }
 
 @media (max-width: 767px) {
-.toggle-menu {display: block;}}
+.js .toggle-menu {display: block;}}
 
 header nav ul {display: flex;}
 
 @media (max-width: 767px) {
-  header nav ul {
+  .js header nav ul {
     position: absolute;
     top: 100%;
     left: 0;
@@ -255,7 +253,7 @@ header nav ul {display: flex;}
     overflow: hidden;
   }
   
-  header nav ul.Active {
+  .js header nav ul.Active {
     opacity: 1;
     visibility: visible;
     transform: translateY(0);
@@ -265,6 +263,14 @@ header nav ul {display: flex;}
   header nav ul li {
     border-bottom: 1px solid rgba(255, 255, 255, 0.1);
   }
+}
+
+@media (max-width: 767px) {
+  html:not(.js) header {position: relative; background-color: #0d1724;}
+  html:not(.js) header .container {flex-wrap: wrap; gap: 8px; padding-block: 10px;}
+  html:not(.js) header nav {width: 100%;}
+  html:not(.js) header nav ul {width: 100%; flex-wrap: wrap;}
+  html:not(.js) header nav ul li a {padding: 8px 10px;}
 }
 
 header nav ul li a {
@@ -577,10 +583,6 @@ header nav ul li a:hover::after {
   margin-top: 60px;
 }
 
-.imgs-container img {
-  width: 360px;
-  height: 270px;
-}
 @media(min-width : 576px) {
   .imgs-container {
     grid-template-columns: repeat(2,1fr);
@@ -601,6 +603,8 @@ header nav ul li a:hover::after {
 }
 
 .portfolio .box img {
+  display: block;
+  width: 100%;
   height: 100%;
   object-fit: cover;
   transition: transform 0.5s ease;
@@ -1072,6 +1076,7 @@ header nav ul li a:hover::after {
 .subscribe form i {
   position: absolute;
   top: 50%;
+  transform: translateY(-50%);
   left: 25px;
   font-size: 1.25rem;
   color: var(--main-color);
@@ -1223,7 +1228,6 @@ header nav ul li a:hover::after {
 
 .footer {
   padding: var(--section-padding) 0;
-  background-color: var(--white-color);
   background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
   url("../img/subscribe.webp") center/cover no-repeat;
   position: relative;

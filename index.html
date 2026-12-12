@@ -4,7 +4,8 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Kasper | Creative Design Agency</title>
+<title>Kasper | A one-page HTML &amp; CSS template by Sameh Gad</title>
+<meta name="description" content="Kasper is a one-page agency template hand-coded in HTML, CSS and a little vanilla JavaScript by Sameh Gad. No framework, no build step." />
 
 <!-- Normalize CSS -->
 <link rel="stylesheet" href="css/normalize.css" />
@@ -22,8 +23,8 @@
 
 <header role="banner">
  <div class="container">
- <a href="#" class="logo" aria-label="Kasper Logo">
-  <img src="img/logo.webp" alt="Kasper Logo"/>
+ <a href="#" class="logo" aria-label="Kasper home">
+  <img src="img/logo.webp" alt="Kasper logo"/>
   </a>
   <nav role="navigation" aria-label="Main Menu">
   <button class="toggle-menu" aria-label="Open menu" aria-expanded="false" aria-controls="main-menu">
@@ -34,14 +35,9 @@
    <li><a href="#services">Services</a></li>
    <li><a href="#portfolio">Portfolio</a></li>
     <li><a href="#about">About</a></li>
-     <li><a href="#pricing">Pricing</a></li>
+     <li><a href="#build">Code</a></li>
      <li><a href="#contact">Contact</a></li>
      </ul>
-     <div class="form">
-     <button type="button" aria-label="Search site" class="search-btn">
-     <i class="fas fa-search" aria-hidden="true"></i>
-      </button>
-      </div>
      </nav>
     </div>
 </header>
@@ -51,56 +47,45 @@
     <div class="overlay" aria-hidden="true"></div>
     <div class="text">
       <div class="content">
-        <h1 id="landing-heading">Hello World!<br>We Are Kasper. We Make Art.</h1>
-        <p>Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem. Mauris blandit aliquet elit, eget tincidunt nibh pulvinar a. Curabitur aliquet quam.</p>
+        <h1 id="landing-heading">Hi, I'm Sameh.<br>This is Kasper, a template I built.</h1>
+        <p>One page of hand-written HTML and CSS with a little vanilla JavaScript. No framework, no build step. The design starts from a project in Osama Elzero's HTML and CSS course; the markup, styling and responsive work are my own.</p>
       </div>
     </div>
-    <button class="change-background fa-angle-left" aria-label="Previous slide">
-        <i class="fas fa-angle-left" aria-hidden="true"></i>
-    </button>
-    <button class="change-background fa-angle-right" aria-label="Next slide">
-        <i class="fas fa-angle-right" aria-hidden="true"></i>
-    </button>
-    <ul class="bullets" role="tablist" aria-label="Slide indicators">
-        <li role="tab" aria-selected="false" aria-label="Slide 1"></li>
-        <li role="tab" aria-selected="true" aria-label="Slide 2" class="active"></li>
-        <li role="tab" aria-selected="false" aria-label="Slide 3"></li>
-    </ul>
    </section>
    <!-- Services Section -->
    <section class="services" id="services" aria-labelledby="services-heading">
       <div class="container">
         <div class="main-heading">
-          <h2 id="services-heading">Services</h2>
-          <p>Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem. Mauris blandit aliquet elit, eget tincidunt.</p>
+          <h2 id="services-heading">What I Do</h2>
+          <p>Frontend work only. I build the interface, and I hand over the code with setup notes.</p>
         </div>
         <div class="services-container">
             <article class="srv-box">
-                <i class="fas fa-desktop fa-3x"></i>
+                <i class="fas fa-desktop fa-3x" aria-hidden="true"></i>
                 <div class="text">
-                    <h3>Creative Web Design</h3>
-                    <p>Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem. Mauris blandit aliquet elit, eget tincidunt nibh pulvinar a.</p>
+                    <h3>Responsive landing pages</h3>
+                    <p>Hand-written HTML and CSS that holds its shape from a small phone to a wide desktop.</p>
                 </div>
             </article>
             <article class="srv-box">
-                <i class="fas fa-cog fa-3x"></i>
+                <i class="fas fa-pencil-ruler fa-3x" aria-hidden="true"></i>
                 <div class="text">
-                    <h3>Technical Support</h3>
-                    <p>Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem. Mauris blandit aliquet elit, eget tincidunt nibh pulvinar a.</p>
+                    <h3>Figma to code</h3>
+                    <p>A supplied Figma design implemented faithfully, across screen sizes.</p>
                 </div>
             </article>
             <article class="srv-box">
-                <i class="fas fa-pencil-ruler fa-3x"></i>
+                <i class="fas fa-cog fa-3x" aria-hidden="true"></i>
                 <div class="text">
-                    <h3>UI/UX Design</h3>
-                    <p>Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem. Mauris blandit aliquet elit, eget tincidunt nibh pulvinar a.</p>
+                    <h3>React and Next.js</h3>
+                    <p>Pages, components and small apps built with React and Next.js.</p>
                 </div>
             </article>
             <article class="srv-box">
-                <i class="fas fa-camera fa-3x"></i>
+                <i class="fas fa-code fa-3x" aria-hidden="true"></i>
                 <div class="text">
-                    <h3>Photography</h3>
-                    <p>Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem. Mauris blandit aliquet elit, eget tincidunt nibh pulvinar a.</p>
+                    <h3>Bug fixes</h3>
+                    <p>Layout and CSS problems found and fixed, with the cause explained.</p>
                 </div>
             </article>
         </div>
@@ -108,14 +93,14 @@
    </section>
    <!-- Design Section -->
    <section class="design" aria-labelledby="design-heading">
-    <div class="image" aria-hidden="true"><img src="img/mobile.webp" alt="Mobile design" loading="lazy"></div>
+    <div class="image" aria-hidden="true"><img src="img/mobile.webp" alt="" loading="lazy"></div>
     <div class="text">
-      <h2 id="design-heading">Our Design Comes With...</h2>
+      <h2 id="design-heading">How It's Built</h2>
       <ul>
-          <li>Responsive Design</li>
-          <li>Modern And Clean Design</li>
-          <li>Clean Code</li>
-          <li>Browser Friendly</li>
+          <li>Semantic HTML5</li>
+          <li>Custom CSS, no framework</li>
+          <li>Five responsive breakpoints</li>
+          <li>Keyboard and screen-reader friendly</li>
       </ul>
     </div>
    </section>
@@ -123,171 +108,150 @@
    <section class="portfolio" id="portfolio" aria-labelledby="portfolio-heading">
     <div class="container">
       <div class="main-heading">
-        <h2 id="portfolio-heading">Portfolio</h2>
-        <p>Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem. Mauris blandit aliquet elit, eget tincidunt.</p>
+        <h2 id="portfolio-heading">What's On The Page</h2>
+        <p>Eight of the sections in this build. The artwork is placeholder imagery, not client work.</p>
       </div>
-      <ul class="shuffle" role="tablist" aria-label="Portfolio categories">
-        <li role="tab" aria-selected="true" class="active">All</li>
-        <li role="tab" aria-selected="false">App</li>
-        <li role="tab" aria-selected="false">Photo</li>
-        <li role="tab" aria-selected="false">Web</li>
-        <li role="tab" aria-selected="false">Print</li>
-      </ul>
-      <div class="imgs-container" role="region">
+      <div class="imgs-container" role="region" aria-label="Sections in this build">
         <!-- Portfolio Images -->
         <figure class="box">
-           <img src="img/shuffle-01.webp" alt="Design project" loading="lazy" >
+           <img src="img/shuffle-01.webp" alt="" loading="lazy" >
            <figcaption class="caption">
-            <h4>Awesome Image</h4>
-            <p>Photography</p>
+            <h4>Header and menu</h4>
+            <p>Collapsible nav on phones</p>
            </figcaption>
         </figure>
         <figure class="box">
-           <img src="img/shuffle-02.webp" alt="Design project" loading="lazy">
+           <img src="img/shuffle-02.webp" alt="" loading="lazy">
            <figcaption class="caption">
-            <h4>Awesome Image</h4>
-            <p>Photography</p>
+            <h4>Hero</h4>
+            <p>Full-height section with a text panel</p>
            </figcaption>
         </figure>
         <figure class="box">
-           <img src="img/shuffle-03.webp" alt="Design project" loading="lazy">
+           <img src="img/shuffle-03.webp" alt="" loading="lazy">
            <figcaption class="caption">
-            <h4>Awesome Image</h4>
-            <p>Photography</p>
+            <h4>Services grid</h4>
+            <p>Four cards in a CSS Grid</p>
            </figcaption>
         </figure>
         <figure class="box">
-           <img src="img/shuffle-04.webp" alt="Design project" loading="lazy">
+           <img src="img/shuffle-04.webp" alt="" loading="lazy">
            <figcaption class="caption">
-            <h4>Awesome Image</h4>
-            <p>Photography</p>
+            <h4>Design showcase</h4>
+            <p>Image and feature list side by side</p>
            </figcaption>
         </figure>
         <figure class="box">
-           <img src="img/shuffle-05.webp" alt="Design project" loading="lazy">
+           <img src="img/shuffle-05.webp" alt="" loading="lazy">
            <figcaption class="caption">
-            <h4>Awesome Image</h4>
-            <p>Photography</p>
+            <h4>Gallery</h4>
+            <p>Eight-item responsive grid</p>
            </figcaption>
         </figure>
         <figure class="box">
-           <img src="img/shuffle-06.webp" alt="Design project" loading="lazy">
+           <img src="img/shuffle-06.webp" alt="" loading="lazy">
            <figcaption class="caption">
-            <h4>Awesome Image</h4>
-            <p>Photography</p>
+            <h4>Statistics band</h4>
+            <p>Four figures over a background image</p>
            </figcaption>
         </figure>
         <figure class="box">
-           <img src="img/shuffle-07.webp" alt="Design project" loading="lazy">
+           <img src="img/shuffle-07.webp" alt="" loading="lazy">
            <figcaption class="caption">
-            <h4>Awesome Image</h4>
-            <p>Photography</p>
+            <h4>Skill bars</h4>
+            <p>Progress bars built from plain divs</p>
            </figcaption>
         </figure>
         <figure class="box">
-           <img src="img/shuffle-08.webp" alt="Design project" loading="lazy">
+           <img src="img/shuffle-08.webp" alt="" loading="lazy">
            <figcaption class="caption">
-            <h4>Awesome Image</h4>
-            <p>Photography</p>
+            <h4>Contact</h4>
+            <p>Form layout with a details column</p>
            </figcaption>
         </figure>
       </div>
-      <button class="more">More</button>
-   </section>
-   <!-- Video Section -->
-   <section class="video" aria-labelledby="video-heading">
-    <video autoplay muted loop playsinline src="img/awesome-video_2.mp4" type="video/mp4">
-      Cannot play this video
-    </video>
-    <div class="text">
-        <h2>Super Awesome Video Here</h2>
-        <p>It's All You Need</p>
-        <button>See More</button>
-    </div>
    </section>
    <!-- About Section -->
    <section class="about" id="about" aria-labelledby="about-heading">
     <div class="container">
      <div class="main-heading">
-      <h2 id="about-heading">About Us</h2>
-      <p>Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem. Mauris blandit aliquet elit, eget tincidunt.</p>
+      <h2 id="about-heading">About This Build</h2>
+      <p>Kasper is a one-page agency template. The design follows a project from Osama Elzero's HTML and CSS course; I rebuilt every section in my own styling and added the responsive behaviour, the accessibility details and the small interactions. It is practice work, not client work. The projects I build for real, a hotel booking app, a staff dashboard and a pizza-ordering app, are on my GitHub.</p>
     </div>
-    <img src="img/about.webp" alt="About Kasper" loading="lazy" width="600" height="400">
+    <img src="img/about.webp" alt="Preview graphic for the Kasper template" loading="lazy" width="600" height="400">
     </div>
    </section>
    <!-- Stats Section -->
    <section class="stats" aria-labelledby="stats-heading">
-    <h2 id="stats-heading" class="sr-only">Company Statistics</h2>
+    <h2 id="stats-heading" class="sr-only">Numbers on this build</h2>
     <div class="container">
         <div class="box">
-            <i class="fas fa-mug-hot" aria-hidden="true"></i>
-            <div class="number" aria-label="1236 Coffee Cups">1,236</div>
-            <p>Coffee Drinks</p>
+            <i class="fas fa-layer-group" aria-hidden="true"></i>
+            <div class="number" aria-label="11 sections">11</div>
+            <p>Sections</p>
         </div>
         <div class="box">
-            <i class="far fa-folder" aria-hidden="true"></i>
-            <div class="number" aria-label="256 Projects">256</div>
-            <p>Completed Projects</p>
+            <i class="fas fa-mobile-screen" aria-hidden="true"></i>
+            <div class="number" aria-label="5 breakpoints">5</div>
+            <p>Responsive breakpoints</p>
         </div>
         <div class="box">
-            <i class="far fa-envelope" aria-hidden="true"></i>
-            <div class="number" aria-label="1743 Messages">1,743</div>
-            <p>Mail Sent</p>
+            <i class="fas fa-file-code" aria-hidden="true"></i>
+            <div class="number" aria-label="0 CSS frameworks">0</div>
+            <p>CSS frameworks</p>
         </div>
         <div class="box">
-            <i class="fas fa-trophy" aria-hidden="true"></i>
-            <div class="number" aria-label="17 Awards">17</div>
-            <p>Awards Received</p>
+            <i class="fas fa-code" aria-hidden="true"></i>
+            <div class="number" aria-label="0 JavaScript libraries">0</div>
+            <p>JS libraries</p>
         </div>
     </div>
    </section>
    <!-- Skills Section -->
    <section class="our-skills" aria-labelledby="skills-section">
-    <h2 id="skills-section" class="sr-only">Skills & Certifications</h2>
+    <h2 id="skills-section" class="sr-only">Notes on the build and skills</h2>
     <div class="container">
         <div class="reviews">
-            <h3>Client Reviews</h3>
-            <p>Discover what our clients say about their experience with us</p>
+            <h3>Notes On The Build</h3>
+            <p>Two things worth knowing before you read the code</p>
             <article class="content">
-                <img src="img/skills-01.jpg" alt="Client image" width="100" height="100" loading="lazy" />
                 <div class="text">
-                    <blockquote>Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem. Mauris blandit aliquet elit, eget tincidunt.</blockquote>
-                    <p>John Doe, CEO</p>
+                    <blockquote>The layout is CSS Grid and Flexbox throughout, with no float-based layout anywhere. That was the main thing I set out to practise.</blockquote>
+                    <p>Sameh Gad</p>
                 </div>
             </article>
             <article class="content">
-                <img src="img/skills-02.webp" alt="Client image" width="100" height="100" loading="lazy" />
                 <div class="text">
-                    <blockquote>Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem. Mauris blandit aliquet elit, eget tincidunt.</blockquote>
-                    <p>John Doe, CEO</p>
+                    <blockquote>Every content image has alt text, the decorative artwork has an empty alt, the menu button reports whether it is open, and there is a skip link to the main content.</blockquote>
+                    <p>Sameh Gad</p>
                 </div>
             </article>
         </div>
         <div>
-            <h3>Skills</h3>
-            <p>We have extensive experience in various technologies</p>
+            <h3>Skills (self-assessed)</h3>
+            <p>Where I would put myself today, not a measured score</p>
             <div class="prog-holder">
-                <h4>Adobe</h4>
-                <div class="prog" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                <h4>HTML &amp; CSS</h4>
+                <div class="prog" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="HTML and CSS, self-assessed 90 out of 100">
                     <span style="width: 90%" data-progress="90%"></span>
-                </div>
-            </div>
-            <div class="prog-holder">
-                <h4>HTML & CSS</h4>
-                <div class="prog" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
-                    <span style="width: 85%" data-progress="85%"></span>
                 </div>
             </div>
             <div class="prog-holder">
                 <h4>JavaScript</h4>
-                <div class="prog" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
-                    <span style="width: 80%" data-progress="80%"></span>
+                <div class="prog" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="JavaScript, self-assessed 75 out of 100">
+                    <span style="width: 75%" data-progress="75%"></span>
                 </div>
             </div>
             <div class="prog-holder">
-                <h4>PHP</h4>
-                <div class="prog" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
-                    <span style="width: 90%" data-progress="90%"></span>
+                <h4>React</h4>
+                <div class="prog" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" aria-label="React, self-assessed 70 out of 100">
+                    <span style="width: 70%" data-progress="70%"></span>
+                </div>
+            </div>
+            <div class="prog-holder">
+                <h4>Next.js</h4>
+                <div class="prog" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100" aria-label="Next.js, self-assessed 65 out of 100">
+                    <span style="width: 65%" data-progress="65%"></span>
                 </div>
             </div>
         </div>
@@ -296,98 +260,99 @@
    <!-- Quote Section -->
    <section class="quote" aria-labelledby="quote-heading">
       <div class="container">
+        <h2 id="quote-heading" class="sr-only">A note on this template</h2>
         <blockquote>
-          <q>Accumsan id imperdiet et, porttitor at sem. Mauris blandit aliquet elit, eget tincidunt.</q>
-          <footer> <cite>John Doe</cite></footer>
+          <q>One page, hand-written HTML and CSS, no framework and no build step. The design came from a course; the rest is my own work.</q>
+          <footer> <cite>Sameh Gad</cite></footer>
         </blockquote>
       </div>
    </section>
-   <!-- Pricing Section -->
-   <section class="pricing" id="pricing" aria-labelledby="pricing-heading">
+   <!-- Code Section (reuses the pricing card layout) -->
+   <section class="pricing" id="build" aria-labelledby="build-heading">
     <div class="container">
       <div class="main-heading">
-        <h2 id="pricing-heading">Pricing</h2>
-        <p>Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem. Mauris blandit aliquet elit, eget tincidunt.</p>
+        <h2 id="build-heading">Inside The Code</h2>
+        <p>What the page is made of, and where to read it</p>
       </div>
       <div class="plans">
         <article class="plan">
           <div class="head">
-            <h3>Basic</h3>
-            <span aria-label="19 USD per month">19</span>
+            <h3>Markup</h3>
+            <span aria-hidden="true">01</span>
           </div>
           <ul>
-            <li>Feature No 1</li>
-            <li>Extra Feature</li>
-            <li>Extra Feature No 2</li>
-            <li>Feature</li>
+            <li>Semantic HTML5 landmarks</li>
+            <li>One h1, then h2 and h3</li>
+            <li>ARIA labels on the nav and menu button</li>
+            <li>Skip link to the main content</li>
           </ul>
-          <div class="foot"><a href="#">Buy Now</a></div>
+          <div class="foot"><a href="https://github.com/Sameh-Gad/Kasper/blob/master/index.html" target="_blank" rel="noopener">View the HTML</a></div>
         </article>
         <article class="plan">
           <div class="head">
-            <h3>Premium</h3>
-            <span aria-label="29 USD per month">29</span>
+            <h3>Styling</h3>
+            <span aria-hidden="true">02</span>
           </div>
           <ul>
-            <li>Feature No 1</li>
-            <li>Extra Feature</li>
-            <li>Extra Feature No 2</li>
-            <li>Feature</li>
+            <li>Custom properties for the palette</li>
+            <li>Flexbox and Grid, no framework</li>
+            <li>clamp() for fluid type and spacing</li>
+            <li>Transitions and keyframe animations</li>
           </ul>
-          <div class="foot"><a href="#">Buy Now</a></div>
+          <div class="foot"><a href="https://github.com/Sameh-Gad/Kasper/blob/master/css/kaspar.css" target="_blank" rel="noopener">View the CSS</a></div>
         </article>
         <article class="plan">
           <div class="head">
-            <h3>Pro</h3>
-            <span aria-label="39 USD per month">39</span>
+            <h3>Behaviour</h3>
+            <span aria-hidden="true">03</span>
           </div>
           <ul>
-            <li>Feature No 1</li>
-            <li>Extra Feature</li>
-            <li>Extra Feature No 2</li>
-            <li>Feature</li>
+            <li>Mobile menu toggle</li>
+            <li>Back-to-top button on scroll</li>
+            <li>Fade-in for lazy-loaded images</li>
+            <li>No JavaScript libraries</li>
           </ul>
-          <div class="foot"><a href="#">Buy Now</a></div>
+          <div class="foot"><a href="https://github.com/Sameh-Gad/Kasper/blob/master/index.html" target="_blank" rel="noopener">View the script</a></div>
         </article>
         <article class="plan">
           <div class="head">
-            <h3>Platinum</h3>
-            <span aria-label="49 USD per month">49</span>
+            <h3>Responsive</h3>
+            <span aria-hidden="true">04</span>
           </div>
           <ul>
-            <li>Feature No 1</li>
-            <li>Extra Feature</li>
-            <li>Extra Feature No 2</li>
-            <li>Feature</li>
+            <li>Breakpoints at 576, 768, 992, 1200 and 1400px</li>
+            <li>Navigation collapses to a menu button</li>
+            <li>Sections stack in one column on phones</li>
+            <li>Reduced-motion support</li>
           </ul>
-          <div class="foot"><a href="#">Buy Now</a></div>
+          <div class="foot"><a href="https://github.com/Sameh-Gad/Kasper/blob/master/css/kaspar.css" target="_blank" rel="noopener">See the queries</a></div>
         </article>
       </div>
-      <p class="contact-text">Contact us if you have a special request</p>
-      <a href="#contact" class="contact-link">Contact Us</a>
+      <p class="contact-text">The whole thing is on GitHub, comments and all.</p>
+      <a href="https://github.com/Sameh-Gad/Kasper" class="contact-link" target="_blank" rel="noopener">View the code</a>
    </section>
    <!-- Subscribe Section -->
    <section class="subscribe" aria-labelledby="subscribe-heading">
       <div class="container">
-        <h2 id="subscribe-heading" class="sr-only">Subscribe Newsletter</h2>
-        <form action="#" method="post">
+        <h2 id="subscribe-heading" class="sr-only">Newsletter form, a layout demo</h2>
+        <form action="#" method="post" onsubmit="return false">
           <label for="subscribe-email" class="sr-only">Email</label>
           <i class="far fa-envelope fa-lg" aria-hidden="true"></i>
           <input type="email" name="mail" id="subscribe-email" placeholder="Your email" required>
           <input type="submit" value="Subscribe">
         </form>
-        <p>Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem. Mauris blandit aliquet elit, eget tincidunt.</p>
+        <p>This newsletter band is part of the template layout. The form is not connected to a mailing list, so nothing happens when you submit it. If you want to reach me, the email is in the contact section below.</p>
       </div>
    </section>
    <!-- Contact Section -->
    <section class="contact" id="contact" aria-labelledby="contact-heading">
   <div class="container">
     <div class="main-heading">
-      <h2 id="contact-heading">Contact Us</h2>
-      <p>Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem. Mauris blandit aliquet elit, eget tincidunt.</p>
+      <h2 id="contact-heading">Contact</h2>
+      <p>The form below is a layout demo with no backend behind it. Email me or find me on GitHub instead.</p>
     </div>
     <div class="content">
-      <form action="#" method="post" role="form">
+      <form action="#" method="post" role="form" onsubmit="return false">
         <label for="contact-name" class="sr-only">Your Name</label>
         <input class="main-input" type="text" id="contact-name" name="name" placeholder="Your Name" required />
         <label for="contact-email" class="sr-only">Your Email</label>
@@ -399,12 +364,11 @@
       <div class="info">
         <address>
           <p><strong>Get In Touch:</strong><br />
-            <a href="tel:+00123456789" class="phone">+00 123.456.789</a><br />
-            <a href="tel:+00123456789" class="phone">+00 123.456.789</a><br />
-            <a href="mailto:info@example.com" class="email">info@example.com</a>
+            <a href="mailto:samehgad728@gmail.com" class="email">samehgad728@gmail.com</a><br />
+            <a href="https://github.com/Sameh-Gad" class="email" target="_blank" rel="noopener">github.com/Sameh-Gad</a>
           </p>
-          <h4>Where We Are</h4>
-          <p>Awesome Address 17<br />New York, NYC<br />123-4567-890<br />USA</p>
+          <h4>Where I Am</h4>
+          <p>Egypt<br />Working remotely</p>
         </address>
       </div>
     </div>
@@ -414,22 +378,16 @@
 <!-- Footer -->
 <footer class="footer" role="contentinfo">
     <div class="container">
-        <p>We Are Social</p>
+        <p>Find Me</p>
         <nav class="social-icons" aria-label="Social Links">
-            <a href="https://facebook.com" aria-label="Facebook" target="_blank" rel="noopener">
-                <i class="fab fa-facebook-f" aria-hidden="true"></i>
+            <a href="https://github.com/Sameh-Gad" aria-label="GitHub" target="_blank" rel="noopener">
+                <i class="fab fa-github" aria-hidden="true"></i>
             </a>
-            <a href="https://twitter.com" aria-label="Twitter" target="_blank" rel="noopener">
-                <i class="fab fa-twitter" aria-hidden="true"></i>
-            </a>
-            <a href="https://instagram.com" aria-label="Instagram" target="_blank" rel="noopener">
-                <i class="fab fa-instagram" aria-hidden="true"></i>
-            </a>
-            <a href="https://linkedin.com" aria-label="LinkedIn" target="_blank" rel="noopener">
-                <i class="fab fa-linkedin" aria-hidden="true"></i>
+            <a href="mailto:samehgad728@gmail.com" aria-label="Email">
+                <i class="fas fa-envelope" aria-hidden="true"></i>
             </a>
         </nav>
-        <p class="copyright">&copy; <time datetime="2021">2021</time> <span>Kasper</span> All Rights Reserved</p>
+        <p class="copyright">&copy; <time datetime="2026">2026</time> <span>Sameh Gad</span>. Kasper template.</p>
     </div>
 </footer>
 <a href="#home" class="back-to-top" aria-label="Back to top">
@@ -440,7 +398,9 @@
   const toggle = document.querySelector(".toggle-menu");
   const menu = document.getElementById("main-menu");
   toggle.addEventListener("click", () => {
-    menu.classList.toggle("Active");
+    const open = menu.classList.toggle("Active");
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
   });
 
   const btn = document.querySelector('.back-to-top');

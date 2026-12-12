@@ -24,14 +24,15 @@ Every word on the page is about the template itself: there are no invented stati
 
 ## Sections
 
-Home, Services, Design showcase, Portfolio, About, Statistics, Skills, a quote band, Inside The Code (what the page is made of, reusing the pricing card layout), Newsletter and Contact.
+Home, Services, Design showcase, Portfolio, About, Statistics, Skills, a quote band, Inside The Code (four cards describing the markup, styling, behaviour and responsive work), Newsletter and Contact.
 
 ## Features
 
 - **Responsive:** the layout adapts from mobile to desktop, with a collapsible navigation menu on small screens.
-- **Accessible:** a skip link to the main content, ARIA labels on the navigation and menu toggle (`aria-expanded` is updated as the menu opens and closes), alt text on every content image with an empty alt on the decorative artwork, and screen-reader-only headings for the statistics, skills and quote blocks.
+- **Accessible:** a skip link to the main content, ARIA labels on the navigation and menu toggle (`aria-expanded` is updated as the menu opens and closes), alt text on every content image with an empty alt on the decorative artwork, screen-reader-only headings for the statistics, skills and quote blocks, and skill bars labelled as a self-assessment whose values are also given as text.
 - **Pure CSS:** custom properties for the palette, Flexbox and CSS Grid for layout, media queries for breakpoints, transitions and keyframe animations.
 - **Lighter assets:** WebP images, self-hosted Font Awesome, and a single Google Fonts request.
+- **Progressive enhancement:** the image fade-in only applies once the script has run, so images stay visible if it never does.
 
 ## Tech stack
 
@@ -57,7 +58,7 @@ Kasper/
 ├── css/
 │   ├── normalize.css   # reset
 │   ├── all.min.css     # Font Awesome icons
-│   └── kaspar.css      # main stylesheet (the one index.html loads)
+│   └── kasper.css      # main stylesheet (the one index.html loads)
 ├── img/                # WebP imagery, logo and preview screenshot
 └── webfonts/           # Font Awesome font files
 ```

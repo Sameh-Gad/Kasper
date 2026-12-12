@@ -18,14 +18,18 @@ This project is based on the original HTML/CSS project provided by Elzero Web Sc
 - CSS custom properties for the colour palette
 - CSS transitions and keyframe animations
 
+## Content
+
+Every word on the page is about the template itself: there are no invented statistics, awards, testimonials, prices or contact details. The two forms are layout demos and say so on the page; the real contact routes are the email address and the GitHub profile.
+
 ## Sections
 
-Home, Services, Design showcase, Portfolio, Video, About, Statistics, Skills, Pricing, Newsletter and Contact.
+Home, Services, Design showcase, Portfolio, About, Statistics, Skills, a quote band, Inside The Code (what the page is made of, reusing the pricing card layout), Newsletter and Contact.
 
 ## Features
 
 - **Responsive:** the layout adapts from mobile to desktop, with a collapsible navigation menu on small screens.
-- **Accessible:** a skip link to the main content, ARIA labels on the navigation and menu toggle (`aria-expanded`, `aria-controls`), alt text on every image, and screen-reader-only headings for the statistics and skills blocks.
+- **Accessible:** a skip link to the main content, ARIA labels on the navigation and menu toggle (`aria-expanded` is updated as the menu opens and closes), alt text on every content image with an empty alt on the decorative artwork, and screen-reader-only headings for the statistics, skills and quote blocks.
 - **Pure CSS:** custom properties for the palette, Flexbox and CSS Grid for layout, media queries for breakpoints, transitions and keyframe animations.
 - **Lighter assets:** WebP images, self-hosted Font Awesome, and a single Google Fonts request.
 

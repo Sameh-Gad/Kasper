@@ -28,8 +28,8 @@ Home, Services, Design showcase, Portfolio, About, Statistics, Skills, a quote b
 
 ## Features
 
-- **Responsive:** the layout adapts from mobile to desktop, with a collapsible navigation menu on small screens.
-- **Accessible:** a skip link to the main content, ARIA labels on the navigation and menu toggle (`aria-expanded` is updated as the menu opens and closes), alt text on every content image with an empty alt on the decorative artwork, screen-reader-only headings for the statistics, skills and quote blocks, and skill bars labelled as a self-assessment whose values are also given as text.
+- **Responsive:** the layout adapts from mobile to desktop, with 31 media queries at widths between 567px and 1400px, and a collapsible navigation menu on small screens.
+- **Accessible:** a skip link to the main content, ARIA labels on the navigation and menu toggle (`aria-expanded` is updated as the menu opens and closes), alt text on the images that carry meaning and an empty alt on the decorative artwork, including the eight gallery thumbnails, screen-reader-only headings for the statistics, skills and quote blocks, and skill bars labelled as a self-assessment whose values are also given as text.
 - **Pure CSS:** custom properties for the palette, Flexbox and CSS Grid for layout, media queries for breakpoints, transitions and keyframe animations.
 - **Lighter assets:** WebP images, self-hosted Font Awesome, and a single Google Fonts request.
 - **Progressive enhancement:** the image fade-in only applies once the script has run, so images stay visible if it never does.

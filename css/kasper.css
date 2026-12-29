@@ -1,25 +1,7 @@
+@charset "UTF-8";
 /* ===================================
            CSS Variables
    =================================== */
-
-   :root {
-   --main-color: #19c8fa;
-  --transparent-color: rgb(15 116 143 / 70%);
-  --dark-color: #333;
-  --text-color: #777;
-  --white-color: #fff;
-  --black-color: #000;
-  
-  --section-padding: 100px;
-  --container-padding: 15px;
-  
-  --main-font: "Open Sans", "Segoe UI", Tahoma, Arial, sans-serif;
-  
-  --transition-speed: 0.3s;
-  
-  --box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-}
-
 /* ===================================
           Global Reset
    =================================== */
@@ -31,7 +13,7 @@
 
 *::before,
 *::after {
- box-sizing: border-box;
+  box-sizing: border-box;
 }
 
 /* ===================================
@@ -44,50 +26,49 @@ html {
 }
 
 body {
-  font-family: var(--main-font);
+  font-family: "Open Sans", "Segoe UI", Tahoma, Arial, sans-serif;
   line-height: 1.6;
-  color: var(--dark-color);
-  background-color: var(--white-color);
+  color: #333;
+  background-color: #fff;
   min-height: 100vh;
 }
 
 /* ===================================
         Accessibility Helpers
    =================================== */
-
 .sr-only {
-  position: absolute;   
-  width: 1px;            
-  height: 1px;         
+  position: absolute;
+  width: 1px;
+  height: 1px;
   padding: 0;
-  margin: -1px;         
-  overflow: hidden;      
+  margin: -1px;
+  overflow: hidden;
   clip: rect(0, 0, 0, 0);
-  white-space: nowrap;   
-  border: 0;        
+  white-space: nowrap;
+  border: 0;
 }
 
 .skip-link {
-  position: absolute;      
-  top: -40px;               
-  left: 0;                 
-  background: var(--main-color); 
-  color: var(--white-color);     
-  padding: 8px 16px;       
-  text-decoration: none;   
-  z-index: 100;             
-  transition: top var(--transition-speed); 
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: #19c8fa;
+  color: #fff;
+  padding: 8px 16px;
+  text-decoration: none;
+  z-index: 100;
+  transition: top 0.3s;
 }
 
 .skip-link:focus {
   top: 0;
-  outline: 3px solid var(--dark-color);
+  outline: 3px solid #333;
   outline-offset: 2px;
 }
 
 /* Focus Styles for keyboard */
 *:focus-visible {
-  outline: 2px solid var(--main-color);
+  outline: 2px solid #19c8fa;
   outline-offset: 3px;
 }
 
@@ -95,10 +76,10 @@ body {
 *:focus:not(:focus-visible) {
   outline: none;
 }
+
 /* ===================================
               Typography 
   ================================== */
-
 ul, ol {
   list-style: none;
 }
@@ -106,11 +87,10 @@ ul, ol {
 a {
   color: inherit;
   text-decoration: none;
-  transition: color var(--transition-speed);
+  transition: color 0.3s;
 }
-
 a:hover {
-  color: var(--main-color);
+  color: #19c8fa;
 }
 
 img {
@@ -121,15 +101,15 @@ img {
 
 /* Images fade in after they load. The rule only applies when the page's
    script has run, so a script that never runs cannot leave an image invisible. */
-img[loading="lazy"] {
+img[loading=lazy] {
   transition: opacity 0.5s;
 }
 
-.js img[loading="lazy"] {
+.js img[loading=lazy] {
   opacity: 0;
 }
 
-.js img[loading="lazy"].loaded {
+.js img[loading=lazy].loaded {
   opacity: 1;
 }
 
@@ -141,7 +121,7 @@ button {
 }
 
 .container {
-  padding-inline: var(--container-padding);
+  padding-inline: 15px;
   margin-inline: auto;
   width: 100%;
 }
@@ -151,31 +131,26 @@ button {
     max-width: 540px;
   }
 }
-
 @media (min-width: 768px) {
   .container {
     max-width: 720px;
   }
 }
-
 @media (min-width: 992px) {
   .container {
     max-width: 960px;
   }
 }
-
 @media (min-width: 1200px) {
   .container {
     max-width: 1140px;
   }
 }
-
 @media (min-width: 1400px) {
   .container {
     max-width: 1320px;
   }
 }
-
 /* ===================================
                  Header
    =================================== */
@@ -186,7 +161,7 @@ header {
   width: 100%;
   z-index: 1000;
   background-color: transparent;
-  transition: background-color var(--transition-speed);
+  transition: background-color 0.3s;
 }
 
 header .container {
@@ -209,7 +184,7 @@ header .container::after {
 
 .logo img {
   height: 40px;
-  transition: transform var(--transition-speed);
+  transition: transform 0.3s;
 }
 
 .logo:hover img {
@@ -224,7 +199,7 @@ header nav {
 }
 
 .toggle-menu {
-  color: var(--white-color);
+  color: #fff;
   font-size: 22px;
   padding: 0.5rem;
   display: none;
@@ -233,9 +208,13 @@ header nav {
 }
 
 @media (max-width: 767px) {
-.js .toggle-menu {display: block;}}
-
-header nav ul {display: flex;}
+  .js .toggle-menu {
+    display: block;
+  }
+}
+header nav ul {
+  display: flex;
+}
 
 @media (max-width: 767px) {
   .js header nav ul {
@@ -248,35 +227,45 @@ header nav ul {display: flex;}
     opacity: 0;
     visibility: hidden;
     transform: translateY(-10px);
-    transition: opacity var(--transition-speed), transform var(--transition-speed), max-height var(--transition-speed);
+    transition: opacity 0.3s, transform 0.3s, max-height 0.3s;
     max-height: 0;
     overflow: hidden;
   }
-  
   .js header nav ul.Active {
     opacity: 1;
     visibility: visible;
     transform: translateY(0);
     max-height: 500px;
   }
-  
   header nav ul li {
     border-bottom: 1px solid rgba(255, 255, 255, 0.1);
   }
 }
-
 @media (max-width: 767px) {
-  html:not(.js) header {position: relative; background-color: #0d1724;}
-  html:not(.js) header .container {flex-wrap: wrap; gap: 8px; padding-block: 10px;}
-  html:not(.js) header nav {width: 100%;}
-  html:not(.js) header nav ul {width: 100%; flex-wrap: wrap;}
-  html:not(.js) header nav ul li a {padding: 8px 10px;}
+  html:not(.js) header {
+    position: relative;
+    background-color: #0d1724;
+  }
+  html:not(.js) header .container {
+    flex-wrap: wrap;
+    gap: 8px;
+    padding-block: 10px;
+  }
+  html:not(.js) header nav {
+    width: 100%;
+  }
+  html:not(.js) header nav ul {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+  html:not(.js) header nav ul li a {
+    padding: 8px 10px;
+  }
 }
-
 header nav ul li a {
   display: block;
   padding: 40px 10px;
-  color: var(--white-color);
+  color: #fff;
   font-size: 14px;
   position: relative;
 }
@@ -286,9 +275,8 @@ header nav ul li a {
     padding: 15px 20px;
   }
 }
-
 header nav ul li a.active {
-  color: var(--main-color);
+  color: #19c8fa;
 }
 
 header nav ul li a.active::after,
@@ -300,39 +288,37 @@ header nav ul li a:hover::after {
   transform: translateX(-50%);
   width: 50%;
   height: 2px;
-  background-color: var(--main-color);
+  background-color: #19c8fa;
 }
-
 
 /* ===================================
             Landing Section
    =================================== */
- 
-   .landing {
-     background: url("../img/owl.webp") center/cover no-repeat;
-     position: relative;
-    min-height: 100vh;  
-    display: flex;
-    align-items: center;
-   }
+.landing {
+  background: url("../img/owl.webp") center / cover no-repeat;
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
 
-   .landing .overlay {
-    position: absolute;
-    inset: 0;
-     background-color: rgba(0, 0, 0, 0.4);
-     pointer-events: none;
-   }
+.landing .overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+  pointer-events: none;
+}
 
-   .landing .text {
-        position: absolute;
-        width: 100%;
-        max-width: 600px;
-        color: var(--white-color);
-        padding: clamp(2rem, 5vw, 3rem);
-        margin-left: 0;
-        background-color: var(--transparent-color);
-        animation: slideInLeft 1s ease-out;
-   }
+.landing .text {
+  position: absolute;
+  width: 100%;
+  max-width: 600px;
+  color: #fff;
+  padding: clamp(2rem, 5vw, 3rem);
+  margin-left: 0;
+  background-color: rgba(15, 116, 143, 0.7);
+  animation: slideInLeft 1s ease-out;
+}
 
 @keyframes slideInLeft {
   from {
@@ -344,21 +330,18 @@ header nav ul li a:hover::after {
     transform: translateX(0);
   }
 }
-
-@media(max-width:767px) {
+@media (max-width: 767px) {
   .landing .text {
     width: 100%;
     padding: 2rem 1.5rem;
     margin: 0;
   }
 }
-
-@media(min-width:768px) {
+@media (min-width: 768px) {
   .landing .text {
     margin-left: 9%;
   }
-} 
-
+}
 .landing .text .content h1 {
   font-size: clamp(1.5rem, 5vw, 2rem);
   margin-bottom: 1.5rem;
@@ -374,8 +357,9 @@ header nav ul li a:hover::after {
 /* ===================================
         Main Heading Component
    =================================== */
-
-.main-heading { text-align: center; }
+.main-heading {
+  text-align: center;
+}
 
 .main-heading h2 {
   font-size: clamp(1.75rem, 4vw, 2.5rem);
@@ -391,7 +375,7 @@ header nav ul li a:hover::after {
   transform: translateX(-50%);
   /* توسيط الخط */
   height: 2px;
-  background-color: var(--dark-color);
+  background-color: #333;
   bottom: -30px;
   width: 120px;
 }
@@ -404,14 +388,15 @@ header nav ul li a:hover::after {
   width: 14px;
   height: 14px;
   border-radius: 50%;
-  border: 2px solid var(--dark-color);
+  border: 2px solid #333;
   bottom: -35px;
-  background-color: var(--white-color);
+  background-color: #fff;
 }
+
 .main-heading p {
   max-width: 550px;
   margin: 0 auto;
-  color: var(--text-color);
+  color: #777;
   padding: 0 1rem;
 }
 
@@ -419,7 +404,7 @@ header nav ul li a:hover::after {
           Services Section
    =================================== */
 .services {
-  padding: var(--section-padding) 0;
+  padding: 100px 0;
   background-color: #f9f9f9;
 }
 
@@ -435,21 +420,19 @@ header nav ul li a:hover::after {
     grid-template-columns: repeat(2, 1fr);
   }
 }
-
 @media (min-width: 1200px) {
   .services-container {
     gap: 60px 40px;
   }
 }
-
 .srv-box {
   display: flex;
   gap: 50px;
   padding: 20px;
-  background-color: var(--white-color);
+  background-color: #fff;
   border-radius: 8px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-  transition: transform var(--transition-speed), box-shadow var(--transition-speed);
+  transition: transform 0.3s, box-shadow 0.3s;
 }
 
 .srv-box:hover {
@@ -458,13 +441,13 @@ header nav ul li a:hover::after {
 }
 
 .srv-box i {
-  color: var(--dark-color);
+  color: #333;
   flex-shrink: 0;
-  transition: color var(--transition-speed);
+  transition: color 0.3s;
 }
 
 .srv-box:hover i {
-  color: var(--main-color);
+  color: #19c8fa;
 }
 
 @media (max-width: 768px) {
@@ -475,14 +458,14 @@ header nav ul li a:hover::after {
     gap: 30px;
   }
 }
-
 .srv-box .text h3 {
-  color: var(--main-color);
+  color: #19c8fa;
   margin-bottom: 20px;
   font-size: 1.25rem;
 }
+
 .srv-box .text p {
-  color: var(--text-color);
+  color: #777;
   line-height: 1.8;
   margin: 0;
 }
@@ -491,10 +474,10 @@ header nav ul li a:hover::after {
           Design Section
    =================================== */
 .design {
-  padding: var(--section-padding) 0;
+  padding: 100px 0;
   min-height: 600px;
   position: relative;
-  background:url("../img/background.webp") center/cover no-repeat fixed;
+  background: url("../img/background.webp") center / cover no-repeat fixed;
   display: flex;
   align-items: center;
   overflow: hidden;
@@ -504,33 +487,37 @@ header nav ul li a:hover::after {
   content: "";
   position: absolute;
   inset: 0;
-  background-color: rgb(15 116 143 / 5%);
+  background-color: rgba(15, 116, 143, 0.05);
   pointer-events: none;
 }
-   .design .image ,
-   .design .text {
-    position: relative;
-    flex: 1;
-    z-index: 2;
-   }
 
-.design .image {animation: float 3s ease-in-out infinite;}
+.design .image,
+.design .text {
+  position: relative;
+  flex: 1;
+  z-index: 2;
+}
+
+.design .image {
+  animation: float 3s ease-in-out infinite;
+}
 
 @keyframes float {
-  0% , 100% {
+  0%, 100% {
     transform: translateY(0);
   }
-
   50% {
     transform: translateY(-20px);
   }
 }
-
-@media (max-width: 768px) {.design .image {display: none; }}
-
+@media (max-width: 768px) {
+  .design .image {
+    display: none;
+  }
+}
 .design .text {
-  color: var(--white-color);
-  background-color: var(--transparent-color);
+  color: #fff;
+  background-color: rgba(15, 116, 143, 0.7);
   padding: 50px;
   border-radius: 8px;
 }
@@ -546,7 +533,7 @@ header nav ul li a:hover::after {
   padding: 15px 0;
   position: relative;
   padding-left: 40px;
-  transition: padding-left var(--transition-speed);
+  transition: padding-left 0.3s;
 }
 
 .design .text ul li:hover {
@@ -559,7 +546,7 @@ header nav ul li a:hover::after {
   font-weight: 900;
   position: absolute;
   left: 0;
-  color: var(--white-color);
+  color: #fff;
   font-size: 1.2rem;
 }
 
@@ -568,13 +555,12 @@ header nav ul li a:hover::after {
     padding: 30px 20px;
   }
 }
-
 /* ===================================
           Portfolio Section 
    =================================== */
 .portfolio {
-  padding: var(--section-padding) 0;
-  background-color: var(--white-color);
+  padding: 100px 0;
+  background-color: #fff;
 }
 
 .imgs-container {
@@ -583,23 +569,20 @@ header nav ul li a:hover::after {
   margin-top: 60px;
 }
 
-@media(min-width : 576px) {
+@media (min-width: 576px) {
   .imgs-container {
-    grid-template-columns: repeat(2,1fr);
+    grid-template-columns: repeat(2, 1fr);
   }
 }
-
-@media(min-width : 992px)
-{
-  .imgs-container{
-  grid-template-columns:repeat(4,1fr);
+@media (min-width: 992px) {
+  .imgs-container {
+    grid-template-columns: repeat(4, 1fr);
   }
 }
-
 .portfolio .box {
   position: relative;
   overflow: hidden;
-  aspect-ratio: 4/3;
+  aspect-ratio: 4 / 3;
 }
 
 .portfolio .box img {
@@ -624,16 +607,19 @@ header nav ul li a:hover::after {
   transition: bottom 0.4s ease;
 }
 
-.portfolio .box:hover .caption { bottom: 0;}
+.portfolio .box:hover .caption {
+  bottom: 0;
+}
 
 .portfolio .box .caption h3 {
   font-size: 1em;
   font-weight: 600;
   margin-bottom: 10px;
-  color: var(--dark-color);
+  color: #333;
 }
+
 .portfolio .box .caption p {
-  color: var(--main-color);
+  color: #19c8fa;
   margin: 0;
   font-weight: 500;
 }
@@ -641,31 +627,30 @@ header nav ul li a:hover::after {
 /* ===================================
            About Section 
    ============================= */
-  .about {
+.about {
   position: relative;
-  padding-top: var(--section-padding);
-  background-color: var(--white-color);
-  overflow: hidden; 
+  padding-top: 100px;
+  background-color: #fff;
+  overflow: hidden;
 }
 
 .about img {
   margin: 0 auto;
   position: relative;
-  bottom: -100px; 
+  bottom: -100px;
 }
 
-@media(max-width:767px) {
-  .about img { bottom: -60px;}}
-
+@media (max-width: 767px) {
+  .about img {
+    bottom: -60px;
+  }
+}
 /* ===================================
             Stats Section 
    =================================== */
-   
 .stats {
-  padding: var(--section-padding) 0;
-  
-  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
-   url("../img/stats.webp") center/cover no-repeat;
+  padding: 100px 0;
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url("../img/stats.webp") center / cover no-repeat;
 }
 
 .stats .container {
@@ -675,29 +660,28 @@ header nav ul li a:hover::after {
   position: relative;
 }
 
-@media(min-width:567px) {
+@media (min-width: 567px) {
   .stats .container {
-    grid-template-columns: repeat(2,1fr);
+    grid-template-columns: repeat(2, 1fr);
   }
 }
-
-@media(min-width:992px) {
+@media (min-width: 992px) {
   .stats .container {
-    grid-template-columns: repeat(4,1fr);
+    grid-template-columns: repeat(4, 1fr);
   }
 }
-
 .stats .box {
   text-align: center;
   padding: 20px;
-  color: var(--white-color);
-  background-color: var(--transparent-color);
-  transition: transform var(--transition-speed), background-color var(--transition-speed);
+  color: #fff;
+  background-color: rgba(15, 116, 143, 0.7);
+  transition: transform 0.3s, background-color 0.3s;
   border-radius: 8px;
 }
+
 .stats .box:hover {
   transform: translateY(-10px);
- background-color: rgba(15, 116, 143, 0.85);
+  background-color: rgba(15, 116, 143, 0.85);
 }
 
 .stats .box i {
@@ -706,15 +690,15 @@ header nav ul li a:hover::after {
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: var(--black-color);
+  background-color: #000;
   border-radius: 50%;
   margin: 0 auto 30px;
   font-size: 1.5rem;
-  transition: background-color var(--transition-speed), transform var(--transition-speed);
+  transition: background-color 0.3s, transform 0.3s;
 }
 
 .stats .box:hover i {
-  background-color: var(--main-color);
+  background-color: #19c8fa;
   transform: rotate(360deg);
 }
 
@@ -722,7 +706,7 @@ header nav ul li a:hover::after {
   font-size: clamp(2rem, 5vw, 3rem);
   font-weight: bold;
   margin: 0 0 20px;
-  color: var(--white-color);
+  color: #fff;
 }
 
 .stats .box p {
@@ -735,8 +719,8 @@ header nav ul li a:hover::after {
          Skills Section 
    =================================== */
 .our-skills {
-  padding: var(--section-padding) 0;
-   background-color: var(--white-color);
+  padding: 100px 0;
+  background-color: #fff;
 }
 
 .our-skills .container {
@@ -751,18 +735,17 @@ header nav ul li a:hover::after {
     gap: 100px;
   }
 }
-
 .our-skills .container > div > h3 {
   margin: 0 0 30px;
   font-weight: 600;
   text-align: center;
   text-transform: uppercase;
-  color: var(--dark-color);
+  color: #333;
   font-size: clamp(1.5rem, 3vw, 2rem);
 }
 
 .our-skills .container > div > p {
-  color: var(--text-color);
+  color: #777;
   line-height: 1.8;
   text-align: center;
   margin-bottom: 60px;
@@ -775,7 +758,7 @@ header nav ul li a:hover::after {
   padding: 20px;
   background-color: #f9f9f9;
   border-radius: 8px;
-  transition: box-shadow var(--transition-speed), transform var(--transition-speed);
+  transition: box-shadow 0.3s, transform 0.3s;
 }
 
 .reviews .content:hover {
@@ -790,15 +773,14 @@ header nav ul li a:hover::after {
     text-align: center;
   }
 }
-
 .reviews .text {
   line-height: 1.8;
-  color: var(--text-color);
+  color: #777;
   padding-bottom: 20px;
 }
 
 .reviews .text p {
-  color: var(--text-color);
+  color: #777;
   text-align: right;
   font-size: 0.875rem;
   font-style: italic;
@@ -810,7 +792,6 @@ header nav ul li a:hover::after {
     text-align: center;
   }
 }
-
 .prog-holder {
   margin-bottom: 40px;
 }
@@ -819,7 +800,7 @@ header nav ul li a:hover::after {
   margin-bottom: 15px;
   font-weight: 600;
   text-transform: uppercase;
-  color: var(--dark-color);
+  color: #333;
 }
 
 .prog-holder .prog {
@@ -831,7 +812,7 @@ header nav ul li a:hover::after {
 .prog-holder .prog span {
   position: relative;
   display: block;
-  background: linear-gradient(90deg, var(--main-color), #15a8d8);
+  background: linear-gradient(90deg, #19c8fa, #15a8d8);
   height: 100%;
   border-radius: 15px;
 }
@@ -839,8 +820,8 @@ header nav ul li a:hover::after {
 .prog-holder .prog span::before {
   content: attr(data-progress);
   position: absolute;
-  background-color: var(--black-color);
-  color: var(--white-color);
+  background-color: #000;
+  color: #fff;
   top: -45px;
   right: -18px;
   padding: 6px 0;
@@ -856,7 +837,7 @@ header nav ul li a:hover::after {
   position: absolute;
   border-style: solid;
   border-width: 10px;
-  border-color: var(--black-color) transparent transparent ;
+  border-color: #000 transparent transparent;
   right: -8px;
   top: -15px;
 }
@@ -864,13 +845,11 @@ header nav ul li a:hover::after {
 /* ===================================
           Quote Section 
    =================================== */
-
 .quote {
-  padding: var(--section-padding) 0;
-  background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)),
-   url("../img/quote.jpg") center/cover no-repeat fixed;
+  padding: 100px 0;
+  background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)), url("../img/quote.jpg") center / cover no-repeat fixed;
   text-align: center;
-  color: var(--white-color);
+  color: #fff;
   position: relative;
 }
 
@@ -903,7 +882,7 @@ header nav ul li a:hover::after {
 
 .quote cite {
   font-size: 1.125rem;
-  color: var(--main-color);
+  color: #19c8fa;
   font-weight: 600;
   font-style: normal;
 }
@@ -912,8 +891,8 @@ header nav ul li a:hover::after {
         Build Cards Section
    =================================== */
 .build {
-  padding: var(--section-padding) 0;
-   background-color: #f9f9f9;
+  padding: 100px 0;
+  background-color: #f9f9f9;
 }
 
 .build .build-cards {
@@ -923,24 +902,22 @@ header nav ul li a:hover::after {
   margin-top: 60px;
 }
 
-@media(min-width:576px) {
+@media (min-width: 576px) {
   .build .build-cards {
-    grid-template-columns: repeat(2,1fr);
+    grid-template-columns: repeat(2, 1fr);
   }
 }
-
-@media(min-width:992px) {
+@media (min-width: 992px) {
   .build .build-cards {
-    grid-template-columns: repeat(4,1fr);
+    grid-template-columns: repeat(4, 1fr);
   }
 }
-
 .build-cards .build-card {
- background-color: var(--white-color);
- text-align: center;
- border-radius: 3px;
- overflow: hidden;
- transition: transform var(--transition-speed), box-shadow var(--transition-speed);
+  background-color: #fff;
+  text-align: center;
+  border-radius: 3px;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
 }
 
@@ -950,32 +927,34 @@ header nav ul li a:hover::after {
 }
 
 .build-cards .build-card .head {
-  border-top: 3px solid var(--main-color);
+  border-top: 3px solid #19c8fa;
   border-bottom: 1px solid #eee;
   padding: 40px 20px;
-  background: linear-gradient(to bottom, #f9f9f9, var(--white-color));
+  background: linear-gradient(to bottom, #f9f9f9, #fff);
 }
 
 .build-card .head h3 {
   font-weight: 600;
   margin-bottom: 20px;
   text-transform: uppercase;
-  color: var(--dark-color);
+  color: #333;
   font-size: 1.25rem;
 }
 
 .build-card .head span {
   font-size: clamp(2.5rem, 5vw, 3.75rem);
   font-weight: bold;
-  color: var(--main-color);
+  color: #19c8fa;
   position: relative;
 }
 
-.build-card ul {padding: 30px 20px;}
+.build-card ul {
+  padding: 30px 20px;
+}
 
-.build-card  li {
+.build-card li {
   padding: 20px;
-  color: var(--text-color);
+  color: #777;
   position: relative;
 }
 
@@ -993,16 +972,16 @@ header nav ul li a:hover::after {
 .build-card .foot a {
   display: inline-block;
   padding: 15px 40px;
-  border: 2px solid var(--main-color);
-  color: var(--main-color);
+  border: 2px solid #19c8fa;
+  color: #19c8fa;
   font-weight: 600;
   border-radius: 30px;
-  transition: background-color var(--transition-speed), color var(--transition-speed), transform var(--transition-speed);
+  transition: background-color 0.3s, color 0.3s, transform 0.3s;
 }
 
 .build-card:hover .foot a {
-  background-color: var(--main-color);
-  color: var(--white-color);
+  background-color: #19c8fa;
+  color: #fff;
   transform: scale(1.05);
 }
 
@@ -1010,7 +989,7 @@ header nav ul li a:hover::after {
   text-align: center;
   margin: 60px auto 20px;
   font-size: clamp(1.125rem, 2vw, 1.25rem);
-  color: var(--dark-color);
+  color: #333;
 }
 
 .build .contact-link {
@@ -1019,12 +998,12 @@ header nav ul li a:hover::after {
   justify-content: center;
   align-items: center;
   margin: 20px auto;
-  background-color: var(--main-color);
-  color: var(--white-color);
+  background-color: #19c8fa;
+  color: #fff;
   padding: 15px 10px;
   border-radius: 20px;
   font-weight: 600;
-  transition: background-color var(--transition-speed), transform var(--transition-speed), box-shadow var(--transition-speed);
+  transition: background-color 0.3s, transform 0.3s, box-shadow 0.3s;
   box-shadow: 0 4px 10px rgba(25, 200, 250, 0.3);
 }
 
@@ -1038,10 +1017,9 @@ header nav ul li a:hover::after {
             Subscribe Section 
    =================================== */
 .subscribe {
-  padding: var(--section-padding) 0;
-  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
-   url("../img/subscribe.webp") center/cover no-repeat ;
-  color: var(--white-color);
+  padding: 100px 0;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../img/subscribe.webp") center / cover no-repeat;
+  color: #fff;
   position: relative;
 }
 
@@ -1079,38 +1057,38 @@ header nav ul li a:hover::after {
   transform: translateY(-50%);
   left: 25px;
   font-size: 1.25rem;
-  color: var(--main-color);
+  color: #19c8fa;
   z-index: 2;
 }
 
-.subscribe form input[type="email"] {
+.subscribe form input[type=email] {
   border: none;
   background: rgba(255, 255, 255, 0.2);
-  padding: 15px 15px 15px 60px; 
-  color: var(--white-color);
+  padding: 15px 15px 15px 60px;
+  color: #fff;
   font-size: 1rem;
 }
 
-.subscribe form input[type="email"]::placeholder {
+.subscribe form input[type=email]::placeholder {
   color: rgba(255, 255, 255, 0.7);
 }
 
-.subscribe form input[type="email"]:focus {
+.subscribe form input[type=email]:focus {
   background: rgba(255, 255, 255, 0.3);
 }
 
-.subscribe form input[type="submit"] {
-  background-color: var(--main-color);
-  color: var(--white-color);
+.subscribe form input[type=submit] {
+  background-color: #19c8fa;
+  color: #fff;
   padding: 20px;
   border: none;
   text-transform: uppercase;
   font-weight: 600;
   cursor: pointer;
-  transition: background-color var(--transition-speed);
+  transition: background-color 0.3s;
 }
 
-.subscribe form input[type="submit"]:hover {
+.subscribe form input[type=submit]:hover {
   background-color: #15a8d8;
 }
 
@@ -1125,17 +1103,16 @@ header nav ul li a:hover::after {
     flex-direction: column;
     text-align: center;
   }
-.subscribe form input[type="email"]{
-  padding: 10px 10px 10px 50px;
+  .subscribe form input[type=email] {
+    padding: 10px 10px 10px 50px;
+  }
 }
-}
-
 /* ===================================
            Contact Section
    =================================== */
 .contact {
-  padding: var(--section-padding) 0;
-   background-color: var(--white-color);
+  padding: 100px 0;
+  background-color: #fff;
 }
 
 .contact .content {
@@ -1150,7 +1127,6 @@ header nav ul li a:hover::after {
     grid-template-columns: 2fr 1fr;
   }
 }
-
 .contact form {
   display: flex;
   flex-direction: column;
@@ -1162,12 +1138,12 @@ header nav ul li a:hover::after {
   border: 1px solid #ddd;
   border-radius: 8px;
   font-size: 1rem;
-  transition: border-color var(--transition-speed), box-shadow var(--transition-speed);
+  transition: border-color 0.3s, box-shadow 0.3s;
 }
 
 .contact .main-input:focus {
   outline: none;
-  border-color: var(--main-color);
+  border-color: #19c8fa;
   box-shadow: 0 0 0 3px rgba(25, 200, 250, 0.1);
 }
 
@@ -1180,9 +1156,9 @@ header nav ul li a:hover::after {
   resize: vertical;
 }
 
-.contact form input[type="submit"] {
-  background-color: var(--main-color);
-  color: var(--white-color);
+.contact form input[type=submit] {
+  background-color: #19c8fa;
+  color: #fff;
   padding: 20px 40px;
   border: none;
   border-radius: 30px;
@@ -1190,18 +1166,18 @@ header nav ul li a:hover::after {
   font-weight: 600;
   cursor: pointer;
   align-self: flex-end;
-  transition: background-color var(--transition-speed), transform var(--transition-speed), box-shadow var(--transition-speed);
+  transition: background-color 0.3s, transform 0.3s, box-shadow 0.3s;
   box-shadow: 0 4px 10px rgba(25, 200, 250, 0.3);
 }
 
-.contact form input[type="submit"]:hover {
+.contact form input[type=submit]:hover {
   background-color: #15a8d8;
   transform: translateY(-3px);
   box-shadow: 0 6px 15px rgba(25, 200, 250, 0.4);
 }
 
 .contact .info address {
-  color: var(--text-color);
+  color: #777;
   line-height: 2;
   font-style: normal;
   margin-top: 20px;
@@ -1211,7 +1187,7 @@ header nav ul li a:hover::after {
   text-transform: uppercase;
   font-weight: 600;
   font-size: 1.125rem;
-  color: var(--dark-color);
+  color: #333;
 }
 
 .contact .info h3 {
@@ -1219,20 +1195,18 @@ header nav ul li a:hover::after {
   text-transform: uppercase;
   font-weight: 600;
   font-size: 1.125rem;
-  color: var(--dark-color);
+  color: #333;
 }
 
 /* ===================================
            Footer 
    =================================== */
-
 .footer {
-  padding: var(--section-padding) 0;
-  background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)),
-  url("../img/subscribe.webp") center/cover no-repeat;
+  padding: 100px 0;
+  background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url("../img/subscribe.webp") center / cover no-repeat;
   position: relative;
   text-align: center;
-  color: var(--white-color);
+  color: #fff;
 }
 
 .footer p:not(.copyright) {
@@ -1261,13 +1235,13 @@ header nav ul li a:hover::after {
   height: 50px;
   background-color: rgba(255, 255, 255, 0.1);
   border-radius: 50%;
-  color: var(--white-color);
+  color: #fff;
   font-size: 1.25rem;
-  transition: background-color var(--transition-speed), transform var(--transition-speed), box-shadow var(--transition-speed);
+  transition: background-color 0.3s, transform 0.3s, box-shadow 0.3s;
 }
 
 .social-icons a:hover {
-  background-color: var(--main-color);
+  background-color: #19c8fa;
   transform: translateY(-5px) rotate(360deg);
   box-shadow: 0 5px 15px rgba(25, 200, 250, 0.5);
 }
@@ -1277,9 +1251,10 @@ header nav ul li a:hover::after {
   font-size: 1rem;
   opacity: 0.8;
 }
+
 .footer .copyright span {
   font-weight: bold;
-  color: var(--main-color);
+  color: #19c8fa;
 }
 
 /* ===================================
@@ -1291,8 +1266,8 @@ header nav ul li a:hover::after {
   right: 30px;
   width: 50px;
   height: 50px;
-  background-color: var(--main-color);
-  color: var(--white-color);
+  background-color: #19c8fa;
+  color: #fff;
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -1301,10 +1276,11 @@ header nav ul li a:hover::after {
   opacity: 0;
   visibility: hidden;
   transform: translateY(20px);
-  transition: opacity var(--transition-speed), transform var(--transition-speed), background-color var(--transition-speed), box-shadow var(--transition-speed);
+  transition: opacity 0.3s, transform 0.3s, background-color 0.3s, box-shadow 0.3s;
   z-index: 999;
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
 }
+
 .back-to-top.show {
   opacity: 1;
   visibility: visible;
@@ -1326,11 +1302,9 @@ header nav ul li a:hover::after {
     font-size: 1rem;
   }
 }
-
 /* ===================================
            Reduced Motion
    =================================== */
-
 @media (prefers-reduced-motion: reduce) {
   * {
     animation: none !important;
@@ -1343,7 +1317,7 @@ header nav ul li a:hover::after {
    =================================== */
 * {
   scrollbar-width: thin;
-  scrollbar-color: var(--main-color) rgba(0, 0, 0, 0.1);
+  scrollbar-color: #19c8fa rgba(0, 0, 0, 0.1);
 }
 
 *::-webkit-scrollbar {
@@ -1355,7 +1329,7 @@ header nav ul li a:hover::after {
 }
 
 *::-webkit-scrollbar-thumb {
-  background-color: var(--main-color);
+  background-color: #19c8fa;
   border-radius: 10px;
   border: 2px solid transparent;
 }
@@ -1368,24 +1342,25 @@ header nav ul li a:hover::after {
     Responsive Typography
     The only place the root font size is set.
    =================================== */
-
 @media (width < 577px) {
-  html { font-size: 14px; }
+  html {
+    font-size: 14px;
+  }
 }
-
 @media (577px <= width < 993px) {
-  html { font-size: 15px; }
+  html {
+    font-size: 15px;
+  }
 }
-
 @media (width >= 993px) {
-  html { font-size: 16px; }
+  html {
+    font-size: 16px;
+  }
 }
-
 @supports (padding: max(0px)) {
   body {
     padding-inline: max(0px, env(safe-area-inset-left)) max(0px, env(safe-area-inset-right));
   }
-
   header, footer {
     padding-inline: max(15px, env(safe-area-inset-left)) max(15px, env(safe-area-inset-right));
   }
@@ -1393,11 +1368,11 @@ header nav ul li a:hover::after {
 /* Contact links keep their own casing inside the uppercase info block */
 .contact .info .email {
   display: block;
-  color: var(--main-color);
+  color: #19c8fa;
   font-size: 1.125rem;
   text-transform: none;
   font-weight: 600;
-  transition: color var(--transition-speed);
+  transition: color 0.3s;
 }
 
 .contact .info .email:hover {

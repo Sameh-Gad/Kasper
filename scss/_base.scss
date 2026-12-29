@@ -1,0 +1,292 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+/* ===================================
+           CSS Variables
+   =================================== */
+
+   
+
+/* ===================================
+          Global Reset
+   =================================== */
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+*::before,
+*::after {
+ box-sizing: border-box;
+}
+
+/* ===================================
+   3. HTML & Body Setup
+   =================================== */
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%; /* stop iOS from re-scaling text on rotate */
+  overflow-x: hidden;
+}
+
+body {
+  font-family: $main-font;
+  line-height: 1.6;
+  color: $dark-color;
+  background-color: $white-color;
+  min-height: 100vh;
+}
+
+/* ===================================
+        Accessibility Helpers
+   =================================== */
+
+.sr-only {
+  position: absolute;   
+  width: 1px;            
+  height: 1px;         
+  padding: 0;
+  margin: -1px;         
+  overflow: hidden;      
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;   
+  border: 0;        
+}
+
+.skip-link {
+  position: absolute;      
+  top: -40px;               
+  left: 0;                 
+  background: $main-color; 
+  color: $white-color;     
+  padding: 8px 16px;       
+  text-decoration: none;   
+  z-index: 100;             
+  transition: top $transition-speed; 
+}
+
+.skip-link:focus {
+  top: 0;
+  outline: 3px solid $dark-color;
+  outline-offset: 2px;
+}
+
+/* Focus Styles for keyboard */
+*:focus-visible {
+  outline: 2px solid $main-color;
+  outline-offset: 3px;
+}
+
+/*Remove outline from mouse*/
+*:focus:not(:focus-visible) {
+  outline: none;
+}
+/* ===================================
+              Typography 
+  ================================== */
+
+ul, ol {
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color $transition-speed;
+
+  &:hover {  color: $main-color;
+  }
+}
+
+
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Images fade in after they load. The rule only applies when the page's
+   script has run, so a script that never runs cannot leave an image invisible. */
+img[loading="lazy"] {
+  transition: opacity 0.5s;
+}
+
+.js img[loading="lazy"] {
+  opacity: 0;
+}
+
+.js img[loading="lazy"].loaded {
+  opacity: 1;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  border: none;
+  background: none;
+}
+
+.container {
+  padding-inline: $container-padding;
+  margin-inline: auto;
+  width: 100%;
+}
+
+@include above(576px) {
+  .container {
+    max-width: 540px;
+  }
+}
+
+@include above(768px) {
+  .container {
+    max-width: 720px;
+  }
+}
+
+@include above(992px) {
+  .container {
+    max-width: 960px;
+  }
+}
+
+@include above(1200px) {
+  .container {
+    max-width: 1140px;
+  }
+}
+
+@include above(1400px) {
+  .container {
+    max-width: 1320px;
+  }
+}
+
+/* ===================================
+                 Header
+   =================================== */
+header {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  background-color: transparent;
+  transition: background-color $transition-speed;
+}
+
+header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 97px;
+  position: relative;
+}
+
+header .container::after {
+  content: "";
+  position: absolute;
+  height: 1px;
+  background-color: #a2a2a2;
+  bottom: 0;
+  width: calc(100% - 30px);
+  left: 15px;
+}
+
+.logo img {
+  height: 40px;
+  transition: transform $transition-speed;
+}
+
+.logo:hover img {
+  transform: scale(1.05);
+}
+
+header nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 1rem;
+}
+
+.toggle-menu {
+  color: $white-color;
+  font-size: 22px;
+  padding: 0.5rem;
+  display: none;
+  background: transparent;
+  border-radius: 4px;
+}
+
+@include below(767px) {
+.js .toggle-menu {display: block;}}
+
+header nav ul {display: flex;}
+
+@include below(767px) {
+  .js header nav ul {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.95);
+    flex-direction: column;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: opacity $transition-speed, transform $transition-speed, max-height $transition-speed;
+    max-height: 0;
+    overflow: hidden;
+  }
+  
+  .js header nav ul.Active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    max-height: 500px;
+  }
+  
+  header nav ul li {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  }
+}
+
+@include below(767px) {
+  html:not(.js) header {position: relative; background-color: #0d1724;}
+  html:not(.js) header .container {flex-wrap: wrap; gap: 8px; padding-block: 10px;}
+  html:not(.js) header nav {width: 100%;}
+  html:not(.js) header nav ul {width: 100%; flex-wrap: wrap;}
+  html:not(.js) header nav ul li a {padding: 8px 10px;}
+}
+
+header nav ul li a {
+  display: block;
+  padding: 40px 10px;
+  color: $white-color;
+  font-size: 14px;
+  position: relative;
+}
+
+@include below(767px) {
+  header nav ul li a {
+    padding: 15px 20px;
+  }
+}
+
+header nav ul li a.active {
+  color: $main-color;
+}
+
+header nav ul li a.active::after,
+header nav ul li a:hover::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 50%;
+  height: 2px;
+  background-color: $main-color;
+}

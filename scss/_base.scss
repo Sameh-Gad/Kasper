@@ -58,8 +58,8 @@ body {
   position: absolute;      
   top: -40px;               
   left: 0;                 
-  background: $main-color; 
-  color: $white-color;     
+  background: $dark-color; // dark, not the brand cyan: white text on cyan fails AA
+  color: $white-color;
   padding: 8px 16px;       
   text-decoration: none;   
   z-index: 100;             

@@ -52,7 +52,7 @@ body {
   position: absolute;
   top: -40px;
   left: 0;
-  background: #19c8fa;
+  background: #333;
   color: #fff;
   padding: 8px 16px;
   text-decoration: none;
@@ -396,7 +396,7 @@ header nav ul li a:hover::after {
 .main-heading p {
   max-width: 550px;
   margin: 0 auto;
-  color: #777;
+  color: #6b6b6b;
   padding: 0 1rem;
 }
 
@@ -465,7 +465,7 @@ header nav ul li a:hover::after {
 }
 
 .srv-box .text p {
-  color: #777;
+  color: #6b6b6b;
   line-height: 1.8;
   margin: 0;
 }
@@ -745,7 +745,7 @@ header nav ul li a:hover::after {
 }
 
 .our-skills .container > div > p {
-  color: #777;
+  color: #6b6b6b;
   line-height: 1.8;
   text-align: center;
   margin-bottom: 60px;
@@ -775,12 +775,12 @@ header nav ul li a:hover::after {
 }
 .reviews .text {
   line-height: 1.8;
-  color: #777;
+  color: #6b6b6b;
   padding-bottom: 20px;
 }
 
 .reviews .text p {
-  color: #777;
+  color: #6b6b6b;
   text-align: right;
   font-size: 0.875rem;
   font-style: italic;
@@ -954,7 +954,7 @@ header nav ul li a:hover::after {
 
 .build-card li {
   padding: 20px;
-  color: #777;
+  color: #6b6b6b;
   position: relative;
 }
 
@@ -1177,7 +1177,7 @@ header nav ul li a:hover::after {
 }
 
 .contact .info address {
-  color: #777;
+  color: #6b6b6b;
   line-height: 2;
   font-style: normal;
   margin-top: 20px;
